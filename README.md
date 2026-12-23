@@ -1,0 +1,14 @@
+# Toprak Bilge
+
+I’m a BI and analytics engineer working on data platforms and applied AI. My work spans Databricks, PySpark, and Azure Synapse.
+
+[Portfolio](https://turantoprakbilge.github.io/)
+
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [Agent Hub Studio](https://github.com/turantoprakbilge/agent-hub) | Local-first AI workspace with multi-provider model routing, MCP tools, and a model benchmark showcase. |
+| [SignalDeck](https://github.com/turantoprakbilge/signaldeck) | Electron dashboard and desktop widgets for comparing AI model performance, speed, and cost. |
+| [Pulse](https://github.com/turantoprakbilge/Pulse) | Windows desktop monitor for live hardware readings, storage, and network diagnostics. |
+| [KeyboardCleanLock](https://github.com/turantoprakbilge/KeyboardCleanLock) | Native macOS and Windows utility that temporarily locks the keyboard while you clean it. |
