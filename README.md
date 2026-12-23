@@ -1,6 +1,6 @@
 # Toprak Bilge
 
-I’m a BI and analytics engineer working on data platforms and applied AI. My work spans Databricks, PySpark, and Azure Synapse.
+I’m an **AI & Data Engineer** building data platforms and applied AI tools. I work with Databricks, PySpark, and Azure Synapse.
 
 [Portfolio](https://turantoprakbilge.github.io/)
 
